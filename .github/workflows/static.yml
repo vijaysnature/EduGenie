@@ -33,7 +33,10 @@ jobs:
       - name: Upload frontend
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./EduGenie/frontend
+          path: |
+            ./EduGenie/frontend/index.html
+            ./EduGenie/frontend/style.css
+            ./EduGenie/frontend/app.js
 
       - name: Deploy to GitHub Pages
         id: deployment
